@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Het Mehta. — AI Engineer & Developer</title>
+
+  <!-- SEO & Open Graph Meta Tags -->
+  <meta name="description" content="Portfolio of Het Mehta, AI Engineer & Full Stack Developer at Parul University. Exploring OpenTrace, EV Charging Station Locator, and machine learning architectures.">
+  <meta name="author" content="Het Mehta">
+
+  <!-- Open Graph / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://linkedin.com/in/het-mehta-81b65a383">
+  <meta property="og:title" content="Het Mehta. — AI Engineer & Developer">
+  <meta property="og:description" content="Portfolio of Het Mehta, AI Engineer & Full Stack Developer at Parul University. Exploring OpenTrace, EV Charging Station Locator, and machine learning architectures.">
+  <meta property="og:image" content="/images/opentrace.jpg">
+
+  <!-- Fonts: Playfair Display, Inter, Caveat, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/src/css/style.css">
+</head>
+<body>
+
+  <!-- Physical Paper Noise Grain Texture -->
+  <svg class="paper-texture" xmlns="http://www.w3.org/2000/svg">
+    <filter id="noiseFilter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
+    </filter>
+    <rect width="100%" height="100%" filter="url(#noiseFilter)" />
+  </svg>
+
+  <!-- Three.js Kinetic Architectural Wireframe Canvas -->
+  <div id="webgl-canvas-container">
+    <canvas id="webgl-canvas"></canvas>
+  </div>
+
+  <!-- Left Side Rail (Desktop) -->
+  <aside class="side-rail" aria-hidden="true">
+    <a href="#hero" class="side-rail-brand">HM.</a>
+    <div class="side-rail-vertical-text">B.E. ARTIFICIAL INTELLIGENCE • PARUL UNIVERSITY</div>
+    <div class="side-rail-footer">2026</div>
+  </aside>
+
+  <!-- Floating Navigation Bar -->
+  <nav class="top-nav" aria-label="Main Navigation">
+    <ul class="nav-links-list">
+      <li><a href="#hero" class="nav-item-link">Index</a></li>
+      <li><a href="#works" class="nav-item-link">Works</a></li>
+      <li><a href="#about" class="nav-item-link">About</a></li>
+      <li><a href="#skills" class="nav-item-link">Skills</a></li>
+      <li><a href="#journal" class="nav-item-link">Journal</a></li>
+      <li><a href="#resume" class="nav-item-link">Resume</a></li>
+      <li><a href="#contact" class="nav-item-link">Contact</a></li>
+    </ul>
+    <a href="https://www.linkedin.com/in/het-mehta-81b65a383" target="_blank" rel="noopener noreferrer" class="nav-cta-btn">
+      LinkedIn ↗
+    </a>
+  </nav>
+
+  <!-- Site Content Layer -->
+  <div class="site-content">
+
+    <!-- Hero Section ("The Editorial Folio") -->
+    <section class="hero-section" id="hero">
+      
+      <!-- Postal Stamp / Status Badge -->
+      <div class="postal-stamp-wrapper">
+        <div class="washi-tape-top"></div>
+        <div class="postal-badge">
+          <div class="pulse-terracotta"></div>
+          <span class="postal-badge-text">Available for Internships</span>
+        </div>
+      </div>
+
+      <!-- Editorial Manifesto Quote -->
+      <div class="hero-editorial-quote">
+        <p class="editorial-quote-text">
+          "Crafting digital experiences that feel physical, memorable, and meticulously engineered."
+        </p>
+        <svg class="wavy-underline" viewBox="0 0 200 20" preserveAspectRatio="none">
+          <path d="M 5,10 Q 50,16 100,6 T 195,12" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none" />
+        </svg>
+      </div>
+
+      <!-- Massive Serif Display Name -->
+      <div class="hero-name-container">
+        <h1 class="hero-main-title">Het Mehta.</h1>
+        <svg class="name-curved-underline" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <path d="M 5,50 C 30,70 70,30 95,50" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+        </svg>
+      </div>
+
+      <!-- Monospace Meta Row -->
+      <div class="hero-meta-row">
+        <span>AI & Machine Learning</span>
+        <span class="meta-bullet">•</span>
+        <span>Cybersecurity (OSINT)</span>
+        <span class="meta-bullet">•</span>
+        <span>Full-Stack Development</span>
+        <span class="meta-bullet">•</span>
+        <span>Parul University</span>
+      </div>
+
+      <!-- Hero Actions -->
+      <div class="hero-action-buttons">
+        <a href="#works" class="editorial-btn">
+          <span>Explore Selected Works ↓</span>
+        </a>
+        <a href="/resume.pdf" data-open-resume class="editorial-btn editorial-btn-outline">
+          <span>View Curriculum Vitae</span>
+        </a>
+        <a href="https://www.linkedin.com/in/het-mehta-81b65a383" target="_blank" rel="noopener noreferrer" class="editorial-btn" style="background: #0a66c2; border-color: #0a66c2;">
+          <span>Connect on LinkedIn ↗</span>
+        </a>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <div class="scroll-indicator-column">
+        <span class="scroll-text">Scroll</span>
+        <div class="scroll-line-drop"></div>
+      </div>
+    </section>
+
+    <!-- Continuous Infinite Ribbon Ticker -->
+    <div class="ticker-ribbon" aria-hidden="true">
+      <div class="ticker-track">
+        <span class="ticker-item">ARTIFICIAL INTELLIGENCE <span>•</span></span>
+        <span class="ticker-item">MACHINE LEARNING <span>•</span></span>
+        <span class="ticker-item">CYBER INTELLIGENCE & OSINT <span>•</span></span>
+        <span class="ticker-item">PARUL UNIVERSITY <span>•</span></span>
+        <span class="ticker-item">CGPA 8.17 / 10 <span>•</span></span>
+        <span class="ticker-item">FULL STACK ARCHITECT <span>•</span></span>
+        <span class="ticker-item">VADODARA, INDIA <span>•</span></span>
+        <!-- Repeated for seamless loop -->
+        <span class="ticker-item">ARTIFICIAL INTELLIGENCE <span>•</span></span>
+        <span class="ticker-item">MACHINE LEARNING <span>•</span></span>
+        <span class="ticker-item">CYBER INTELLIGENCE & OSINT <span>•</span></span>
+        <span class="ticker-item">PARUL UNIVERSITY <span>•</span></span>
+        <span class="ticker-item">CGPA 8.17 / 10 <span>•</span></span>
+        <span class="ticker-item">FULL STACK ARCHITECT <span>•</span></span>
+        <span class="ticker-item">VADODARA, INDIA <span>•</span></span>
+      </div>
+    </div>
+
+    <!-- About Section ("The Narrative") -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        
+        <!-- Polaroid Archival Frame -->
+        <div class="polaroid-frame">
+          <div class="polaroid-tape"></div>
+          <img src="/images/het_portrait.jpg" alt="Het Mehta" class="polaroid-image">
+          <div class="polaroid-caption">Het Mehta — Vadodara, India</div>
+        </div>
+
+        <!-- Narrative Content -->
+        <div>
+          <div style="font-family: var(--font-mono); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--color-terracotta); margin-bottom: 0.8rem;">
+            [ BIOGRAPHY & PHILOSOPHY ]
+          </div>
+          
+          <h2 style="font-family: var(--font-serif); font-size: clamp(2.4rem, 4vw, 3.5rem); margin-bottom: 1.8rem; line-height: 1.15;">
+            Building intelligent systems that ship with purpose.
+          </h2>
+
+          <p class="narrative-lead">
+            <span class="drop-cap">H</span>ey, I'm Het — an AI Engineering student from Vadodara, currently in my third year at <span class="highlight-span">Parul University</span>. I build systems at the intersection of Machine Learning, ethical cyber intelligence (OSINT), and high-performance web software.
+          </p>
+
+          <p class="narrative-lead" style="margin-top: 1rem;">
+            My main research centers around <span class="highlight-terracotta">OpenTrace</span>, an automated cyber risk intelligence engine that maps digital footprints across public networks, correlates identities, and generates AI privacy hardening guidelines via Groq LLMs. When I am not training models or optimizing spatial graph queries, you'll find me competing in state chess tournaments or debating international policy in Model UN conferences.
+          </p>
+
+          <!-- Academic Credential Card -->
+          <div class="academic-card">
+            <h3>Bachelor of Engineering in Artificial Intelligence</h3>
+            <div class="academic-institution">Parul University — Vadodara, India</div>
+            <div class="academic-meta">May 2023 – Apr 2027 • Academic CGPA: <strong style="color: var(--color-charcoal);">8.17 / 10</strong></div>
+            
+            <div style="font-size: 0.88rem; color: var(--color-charcoal-muted); margin-bottom: 0.8rem;">
+              Core Academic Coursework:
+            </div>
+            
+            <div class="coursework-pills">
+              <span class="course-pill">Data Structures</span>
+              <span class="course-pill">Algorithms</span>
+              <span class="course-pill">Artificial Intelligence</span>
+              <span class="course-pill">Machine Learning</span>
+              <span class="course-pill">Databases & SQL</span>
+              <span class="course-pill">Computer Networks</span>
+              <span class="course-pill">Operating System</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Selected Works ("The Archive & Dossiers") -->
+    <section class="works-section" id="works">
+      <div class="container">
+        
+        <div class="section-header-editorial">
+          <div style="font-family: var(--font-mono); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-terracotta); margin-bottom: 0.8rem;">
+            [ CURATED ARCHIVE ]
+          </div>
+          <h2 class="section-title-serif">
+            Selected Works
+            <svg class="section-title-underline" viewBox="0 0 200 20" preserveAspectRatio="none">
+              <path d="M 5,10 C 50,20 150,0 195,10" stroke="currentColor" stroke-width="4" stroke-linecap="round" fill="none" />
+            </svg>
+          </h2>
+        </div>
+
+        <div class="works-list" id="selectedWorksContainer">
+          <!-- Rendered dynamically by main.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Technical Skills ("The Dark Index") -->
+    <section class="skills-dark-section" id="skills">
+      <div class="container">
+        <div class="skills-dark-header">
+          <div>
+            <div style="font-family: var(--font-mono); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-terracotta); margin-bottom: 0.8rem;">
+              [ TECHNICAL INDEX ]
+            </div>
+            <h2 class="skills-dark-title">Tools & Architecture</h2>
+          </div>
+          <p class="skills-dark-sub">
+            Technologies and models leveraged to build scalable machine learning systems, secure APIs, and responsive digital products.
+          </p>
+        </div>
+
+        <div class="skills-cards-grid" id="skillsCardsContainer">
+          <!-- Rendered dynamically by main.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Journal Entries (Timeline & Accreditations) -->
+    <section class="journal-section" id="journal">
+      <div class="container">
+        
+        <div class="section-header-editorial" style="margin-bottom: 3rem;">
+          <div style="font-family: var(--font-mono); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-terracotta); margin-bottom: 0.8rem;">
+            [ CHRONICLE & HONORS ]
+          </div>
+          <h2 class="section-title-serif">Journal Entries.</h2>
+          <p style="font-family: var(--font-script); font-size: 1.8rem; color: var(--color-charcoal-muted); margin-top: 0.5rem;">
+            Work experience, certifications, and milestones
+          </p>
+        </div>
+
+        <div class="journal-cards-grid" id="journalContainer">
+          <!-- Rendered dynamically by main.js -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Resume Center -->
+    <section class="resume-section" id="resume">
+      <div class="container">
+        <div class="resume-editorial-banner">
+          <div class="resume-editorial-info">
+            <div style="font-family: var(--font-mono); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.15em; color: var(--color-terracotta); margin-bottom: 0.4rem;">
+              [ CURRICULUM VITAE ]
+            </div>
+            <h3>Het Mehta — Official Resume</h3>
+            <p>Bachelor of Engineering in Artificial Intelligence • Parul University • CGPA: <strong>8.17 / 10</strong></p>
+          </div>
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="/resume.pdf" download="HET_MEHTA_RESUME.pdf" class="editorial-btn">
+              <span>⬇ Download PDF</span>
+            </a>
+            <button class="editorial-btn editorial-btn-outline" data-open-resume>
+              <span>Inspect in Browser ↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LinkedIn Submission & Colophon Kit -->
+    <section class="linkedin-section" id="linkedin">
+      <div class="container">
+        <div class="linkedin-editorial-card">
+          <div>
+            <div style="font-family: var(--font-mono); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.15em; color: #0a66c2; margin-bottom: 0.6rem;">
+              [ LINKEDIN SUBMISSION KIT ]
+            </div>
+            <h3 class="linkedin-title-serif">Submit to Your <br>LinkedIn Profile</h3>
+            <p style="color: var(--color-charcoal-light); font-size: 1rem; line-height: 1.65;">
+              Showcase this architectural portfolio to your network, mentors, and recruiters. Ready to copy post copy with one-click intent sharing.
+            </p>
+
+            <div class="post-composer-editorial">
+              <pre id="editorialPostText"></pre>
+            </div>
+
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <button class="editorial-btn" id="copyEditorialPostBtn">
+                <span>📋 Copy Post + Celebrate</span>
+              </button>
+              <button class="editorial-btn" id="shareEditorialLinkedInBtn" style="background: #0a66c2; border-color: #0a66c2;">
+                <span>🚀 Share on LinkedIn</span>
+              </button>
+              <a href="https://www.linkedin.com/in/het-mehta-81b65a383" target="_blank" rel="noopener noreferrer" class="editorial-btn editorial-btn-outline">
+                <span>Open Profile ↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div style="background: #ffffff; border: 1px solid var(--color-border); padding: 2.5rem; border-radius: 2px;">
+            <h4 style="font-family: var(--font-serif); font-size: 1.4rem; margin-bottom: 1.2rem;">Quick Profile Link Steps:</h4>
+            
+            <div style="display: flex; flex-direction: column; gap: 1.2rem; font-size: 0.92rem; color: var(--color-charcoal-light);">
+              <div>
+                <strong style="color: var(--color-charcoal);">1. Add to "Featured" Links:</strong>
+                <p style="margin-top: 0.2rem;">On LinkedIn, click <em>Add section</em> &gt; <em>Add featured</em> &gt; <em>Link</em>. Paste your portfolio link.</p>
+              </div>
+              <div>
+                <strong style="color: var(--color-charcoal);">2. Custom Website Intro Link:</strong>
+                <p style="margin-top: 0.2rem;">Edit header intro &gt; scroll to <em>Custom link</em> &gt; add URL with label: <code>🌐 View Portfolio</code>.</p>
+              </div>
+              <div>
+                <strong style="color: var(--color-charcoal);">3. Direct Profile URL:</strong>
+                <p style="margin-top: 0.2rem; font-family: var(--font-mono); color: var(--color-terracotta);">
+                  linkedin.com/in/het-mehta-81b65a383
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Direct Transmission -->
+    <section class="contact-dark-section" id="contact">
+      <div class="container contact-editorial-grid">
+        <div>
+          <div style="font-family: var(--font-mono); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.2em; color: var(--color-terracotta); margin-bottom: 0.8rem;">
+            [ GET IN TOUCH ]
+          </div>
+          <h2 class="contact-headline">
+            Open to internships, collaborations, and new opportunities.
+          </h2>
+          <p class="contact-subtext">
+            Reach out if you'd like to discuss an AI project, invite me to speak, or just say hello.
+          </p>
+
+          <div class="social-links-row">
+            <a href="mailto:hetmehta0907@gmail.com" class="editorial-social-link">
+              <span>Email: hetmehta0907@gmail.com</span>
+              <span>↗</span>
+            </a>
+            <a href="https://www.linkedin.com/in/het-mehta-81b65a383" target="_blank" rel="noopener noreferrer" class="editorial-social-link">
+              <span>LinkedIn: het-mehta-81b65a383</span>
+              <span>↗</span>
+            </a>
+            <a href="https://github.com/Operator-del" target="_blank" rel="noopener noreferrer" class="editorial-social-link">
+              <span>GitHub: Operator-del</span>
+              <span>↗</span>
+            </a>
+            <a href="https://leetcode.com/u/HetMehtaYt" target="_blank" rel="noopener noreferrer" class="editorial-social-link">
+              <span>LeetCode: HetMehtaYt</span>
+              <span>↗</span>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <form class="editorial-form" id="editorialContactForm">
+            <div class="form-field">
+              <label for="contactName">YOUR NAME</label>
+              <input type="text" id="contactName" placeholder="e.g. Eleanor Vance" required>
+            </div>
+
+            <div class="form-field">
+              <label for="contactEmail">YOUR EMAIL</label>
+              <input type="email" id="contactEmail" placeholder="eleanor@domain.com" required>
+            </div>
+
+            <div class="form-field">
+              <label for="contactMessage">MESSAGE</label>
+              <textarea id="contactMessage" placeholder="Hello! I would like to discuss..." required></textarea>
+            </div>
+
+            <button type="submit" class="editorial-btn" style="width: 100%; justify-content: center; padding: 1rem 0; margin-top: 1rem;">
+              <span>Send Message ↗</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Colophon Footer -->
+    <footer class="colophon-footer">
+      <div class="container">
+        <p>© 2026 Het Mehta. Designed & Engineered with Three.js WebGL & Vanilla CSS.</p>
+        <p style="margin-top: 0.4rem; font-family: var(--font-mono); font-size: 0.75rem;">
+          Parul University Vadodara • Bachelor of Engineering in AI (CGPA: 8.17 / 10)
+        </p>
+      </div>
+    </footer>
+
+  </div><!-- /site-content -->
+
+  <!-- Dossier Modal (Case Study Drawer) -->
+  <div class="dossier-backdrop" id="dossierBackdrop">
+    <div class="dossier-container">
+      <div class="dossier-left-visual" id="dossierLeftVisual">
+        <!-- Injected by JavaScript -->
+      </div>
+      <div class="dossier-right-content" id="dossierRightContent">
+        <!-- Injected by JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume PDF Viewer Modal -->
+  <div class="dossier-backdrop" id="resumeModalBackdrop">
+    <div class="dossier-container" style="width: min(94%, 960px); flex-direction: column;">
+      <div style="display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 2rem; border-bottom: 1px solid var(--color-border-dark);">
+        <h3 style="font-family: var(--font-serif); font-size: 1.3rem;">Curriculum Vitae — Het Mehta</h3>
+        <div style="display: flex; gap: 0.8rem; align-items: center;">
+          <a href="/resume.pdf" download="HET_MEHTA_RESUME.pdf" class="editorial-btn" style="padding: 0.4rem 0.8rem; font-size: 0.8rem;">
+            <span>⬇ Download PDF</span>
+          </a>
+          <button id="closeResumeModalBtn" class="dossier-close-btn" style="position: static;">✕ Close</button>
+        </div>
+      </div>
+      <div style="flex: 1; min-height: 500px;">
+        <iframe src="/resume.pdf#toolbar=1" style="width: 100%; height: 100%; border: none;" title="Het Mehta Resume PDF"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Scripts -->
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
