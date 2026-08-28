@@ -100,7 +100,6 @@ export const portfolioData = {
   skillCategories: [
     {
       category: "Artificial Intelligence & ML",
-      icon: "🧠",
       skills: [
         { name: "Machine Learning Basics", level: "Core" },
         { name: "XGBoost", level: "Tabular" },
@@ -112,7 +111,6 @@ export const portfolioData = {
     },
     {
       category: "Programming Languages",
-      icon: "💻",
       skills: [
         { name: "Python", level: "Primary" },
         { name: "SQL", level: "Databases" },
@@ -123,7 +121,6 @@ export const portfolioData = {
     },
     {
       category: "Frameworks & Backend",
-      icon: "⚡",
       skills: [
         { name: "Django", level: "Python" },
         { name: "Flask", level: "Microservices" },
@@ -135,7 +132,6 @@ export const portfolioData = {
     },
     {
       category: "Data Science & Databases",
-      icon: "📊",
       skills: [
         { name: "Pandas & NumPy", level: "Analytics" },
         { name: "Matplotlib", level: "Data Viz" },
@@ -146,7 +142,6 @@ export const portfolioData = {
     },
     {
       category: "Tools & DevOps",
-      icon: "🛠️",
       skills: [
         { name: "Git & GitHub", level: "VCS" },
         { name: "Docker", level: "Containers" },
@@ -222,19 +217,21 @@ export const portfolioData = {
 
   linkedinShareKit: {
     profileUrl: "https://www.linkedin.com/in/het-mehta-81b65a383",
-    samplePost: `🚀 Pleased to share my new Architectural Editorial Portfolio!
+    samplePost: `I am pleased to share my professional portfolio:
 
-As an AI Engineering student at Parul University (CGPA: 8.17/10), I build intelligent systems at the intersection of Machine Learning, Ethical Cyber Intelligence (OSINT), and modern web architectures.
+As an Artificial Intelligence Engineering student at Parul University (CGPA: 8.17 / 10), I focus on machine learning systems, ethical cyber intelligence (OSINT), and full-stack software development.
 
-Featured in this archive:
-🛡️ OpenTrace — AI-powered Cyber Risk & OSINT digital footprint analyzer (React.js, Groq API, React Flow)
-⚡ EV Charging Station Locator AI — Geospatial navigation engine with 40% latency reduction
-🧠 Interactive Neural Skills Matrix & live dossier telemetry
-📄 Official ATS-ready Resume viewer & one-click download
+Featured Projects:
+• OpenTrace: AI-powered Cyber Risk & OSINT digital footprint analyzer (React.js, Groq API, React Flow)
+• EV Charging Station Locator AI: Geospatial routing engine with 40% latency reduction algorithms
+• Technical Skills & Architecture Index
+• Curriculum Vitae (ATS-compliant view and download)
 
-🔗 Check out the interactive experience and let me know your thoughts!
-Open to AI internships, software engineering roles, and innovative collaborations.
+Explore the portfolio:
+https://het-mehta-portfolio-rouge.vercel.app
 
-#ArtificialIntelligence #MachineLearning #WebDevelopment #ThreeJS #CyberSecurity #OSINT #ParulUniversity #Portfolio #HetMehta`
+Open to AI engineering internships, software development roles, and research collaborations.
+
+#ArtificialIntelligence #MachineLearning #SoftwareEngineering #CyberSecurity #OSINT #ParulUniversity #HetMehta`
   }
 };

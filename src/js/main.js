@@ -85,7 +85,7 @@ function initDossierModal() {
     if (!backdrop || !leftVisual || !rightContent) return;
 
     leftVisual.innerHTML = `
-      <button class="dossier-close-btn" id="modalInternalClose">✕ Close Dossier</button>
+      <button class="dossier-close-btn" id="modalInternalClose">Close Dossier</button>
       <img src="${project.image}" alt="${project.title}" class="dossier-image">
     `;
 
@@ -164,7 +164,7 @@ function runOsintTelemetry() {
     { text: '[+] LinkedIn node verified: in/het-mehta-81b65a383 [MATCHED]', type: 'tel-line-success', delay: 1100 },
     { text: '[+] LeetCode record found: leetcode.com/u/HetMehtaYt [VERIFIED]', type: 'tel-line-success', delay: 1600 },
     { text: '[*] Groq LPU LLM executing ethical privacy risk matrix...', type: 'tel-line-warn', delay: 2200 },
-    { text: '[✓] Footprint audit finalized: Exposure minimal, accounts hardened.', type: 'tel-line-success', delay: 2900 }
+    { text: '[OK] Footprint audit finalized: Exposure minimal, accounts hardened.', type: 'tel-line-success', delay: 2900 }
   ];
 
   logs.forEach(log => {
@@ -188,7 +188,7 @@ function runEvTelemetry() {
     { text: '[*] Applying geospatial distance heuristic across 100+ records...', type: 'tel-line-info', delay: 700 },
     { text: '[+] 1. Tata Power EZ Charge — 1.8 km | ETA: 4 mins | 60 kW Fast', type: 'tel-line-success', delay: 1200 },
     { text: '[+] 2. Jio-bp Pulse Station — 3.1 km | ETA: 7 mins | 120 kW Superfast', type: 'tel-line-success', delay: 1700 },
-    { text: '[✓] Search completed in 14ms (40% search latency optimization).', type: 'tel-line-success', delay: 2300 }
+    { text: '[OK] Search completed in 14ms (40% search latency optimization).', type: 'tel-line-success', delay: 2300 }
   ];
 
   steps.forEach(step => {
@@ -212,7 +212,6 @@ function renderSkillsIndex() {
   container.innerHTML = portfolioData.skillCategories.map(cat => `
     <div class="skill-dark-card">
       <div class="skill-card-top">
-        <div class="skill-icon-box">${cat.icon}</div>
         <h3 class="skill-card-heading">${cat.category}</h3>
       </div>
       <div class="skill-pills-column">
@@ -288,15 +287,9 @@ function initLinkedInKit() {
   copyBtn?.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(portfolioData.linkedinShareKit.samplePost);
-      showToast('LinkedIn announcement post copied to clipboard!');
-      confetti({
-        particleCount: 90,
-        spread: 60,
-        origin: { y: 0.7 },
-        colors: ['#C86B5E', '#1A1A1A', '#8FBC8F', '#F4F1EA']
-      });
+      showToast('Announcement text copied to clipboard.');
     } catch (err) {
-      showToast('Post copied to clipboard!');
+      showToast('Text copied to clipboard.');
     }
   });
 
@@ -318,13 +311,7 @@ function initContactForm() {
     const email = document.getElementById('contactEmail')?.value;
     const message = document.getElementById('contactMessage')?.value;
 
-    showToast(`Transmission received from ${name}. Thank you!`);
-    confetti({
-      particleCount: 70,
-      spread: 50,
-      origin: { y: 0.6 },
-      colors: ['#C86B5E', '#8FBC8F', '#FAF8F5']
-    });
+    showToast(`Thank you, ${name}. Your message has been prepared.`);
 
     form.reset();
 

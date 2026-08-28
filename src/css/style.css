@@ -800,35 +800,24 @@ body {
 }
 
 .skill-dark-card:hover {
-  background: rgba(244, 241, 234, 0.08);
-  border-color: rgba(200, 107, 94, 0.5);
-  transform: translateY(-4px);
+  background: rgba(244, 241, 234, 0.07);
+  border-color: rgba(244, 241, 234, 0.25);
+  transform: translateY(-3px);
 }
 
 .skill-card-top {
   display: flex;
   align-items: center;
-  gap: 0.8rem;
   margin-bottom: 1.5rem;
-  padding-bottom: 1rem;
+  padding-bottom: 0.8rem;
   border-bottom: 1px solid var(--color-border-dark);
-}
-
-.skill-icon-box {
-  width: 40px;
-  height: 40px;
-  border-radius: 8px;
-  background: rgba(200, 107, 94, 0.15);
-  color: var(--color-terracotta);
-  display: grid;
-  place-items: center;
-  font-size: 1.2rem;
 }
 
 .skill-card-heading {
   font-family: var(--font-serif);
-  font-size: 1.25rem;
+  font-size: 1.3rem;
   color: var(--color-paper);
+  font-weight: 600;
 }
 
 .skill-pills-column {
@@ -842,7 +831,8 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 0.55rem 0.8rem;
-  background: rgba(255, 255, 255, 0.03);
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.04);
   border-radius: 4px;
   font-size: 0.88rem;
 }
@@ -850,8 +840,9 @@ body {
 .skill-level-badge {
   font-family: var(--font-mono);
   font-size: 0.72rem;
-  color: var(--color-terracotta);
-  background: rgba(200, 107, 94, 0.12);
+  color: rgba(244, 241, 234, 0.65);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   padding: 0.15rem 0.45rem;
   border-radius: 2px;
 }
